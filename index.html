@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Gallery</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Our Products</h1>
+      <button id="theme-toggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+      </button>
+    </header>
+
+    <main class="gallery">
+      <div class="product-card fade-in">
+        <div class="product-image">
+          <img src="wh-ch520_Primary_image.webp" alt="Product 1" />
+        </div>
+        <div class="product-info">
+          <h3>Wireless Headphones</h3>
+          <p class="price">$99.99</p>
+          <p class="description">
+            Premium sound quality with noise cancellation
+          </p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card fade-in">
+        <div class="product-image">
+          <img src="images.jfif" alt="Product 2" />
+        </div>
+        <div class="product-info">
+          <h3>Smart Watch</h3>
+          <p class="price">$199.99</p>
+          <p class="description">Track your fitness and stay connected</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card fade-in">
+        <div class="product-image">
+          <img src="35059169.jpg" alt="Product 3" />
+        </div>
+        <div class="product-info">
+          <h3>Bluetooth Speaker</h3>
+          <p class="price">$79.99</p>
+          <p class="description">Portable with 20-hour battery life</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
